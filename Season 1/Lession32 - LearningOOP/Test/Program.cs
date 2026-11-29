@@ -16,10 +16,13 @@ namespace Test
 
             string str1 = null;
             var isEqual = "Test".Equals(str1);
-            var isReferenceEqual = ReferenceEquals(str1, "test");
-            
-            Console.WriteLine(isEqual);
-            Console.WriteLine(isReferenceEqual);
+            // var isReferenceEqual = ReferenceEquals(str1, "test");
+            //
+            // Console.WriteLine(isEqual);
+            // Console.WriteLine(isReferenceEqual);
+
+            object objStr = null;
+            string str = objStr as string;
         }
     }
 }
